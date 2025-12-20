@@ -1,4 +1,7 @@
 User-agent: *
-Disallow:
+Disallow: /assets/
+Disallow: /_site/
+Allow: /assets/pdf/
+Crawl-delay: 1
 
 Sitemap: https://namilkim.github.io/sitemap.xml
