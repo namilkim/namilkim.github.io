@@ -233,6 +233,25 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+// Mobile: increase spacing between the profile block and the first heading
+@media (max-width: 767px) {
+  .post {
+    .post-header + article {
+      .profile {
+        margin-bottom: 1.25rem;
+      }
+
+      .profile > figure {
+        margin: 0 0 1rem 0;
+      }
+
+      .profile + .clearfix > h3:first-child {
+        margin-top: 1.5rem !important;
+      }
+    }
+  }
+}
+
 .post-description {
   margin-bottom: 2rem;
   font-size: 0.875rem;
@@ -244,6 +263,21 @@ ul.task-list input[type="checkbox"] {
       color: var(--global-theme-color);
       text-decoration: none;
     }
+  }
+}
+
+// Muted link that inherits surrounding text color (e.g., for inline references)
+.muted-link {
+  color: inherit !important;
+  text-decoration: underline;
+
+  &:visited {
+    color: inherit !important;
+  }
+
+  &:hover {
+    color: var(--global-theme-color) !important;
+    text-decoration: underline;
   }
 }
 
@@ -374,13 +408,39 @@ ul.task-list input[type="checkbox"] {
 
 #light-toggle,
 #search-toggle {
-  padding: 0;
+  padding: 0.25rem 0.5rem;
   border: 0;
   background-color: inherit;
   color: var(--global-text-color);
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
 
   &:hover {
     color: var(--global-hover-color);
+    transform: scale(1.1);
+  }
+
+  i {
+    font-size: 1.2rem;
+    vertical-align: middle;
+  }
+}
+
+// Mobile-friendly navbar improvements
+@media (max-width: 767px) {
+  .navbar-nav {
+    .nav-item {
+      margin: 0.5rem 0;
+    }
+
+    #light-toggle,
+    #search-toggle {
+      padding: 0.5rem;
+      margin: 0.5rem 0;
+      display: block;
+      width: 100%;
+      text-align: left;
+    }
   }
 }
 

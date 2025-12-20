@@ -23,13 +23,17 @@ social: true # includes social icons at the bottom of the page
 
 I am **Namil Kim**, an Associate Professor at the [Graduate School of Information](https://gsi.yonsei.ac.kr) of [Yonsei University](https://www.yonsei.ac.kr/).
 
-My research interests encompass:
+My research investigates how digital technologies reshape decisions, markets, and organizations, with a focus on:
 
-- **Digital Transformation & AI**: Investigating how digitization and artificial intelligence enhance decision-making, drive innovation, and improve organizational performance across sectors including healthcare.
-- **Innovation & Entrepreneurship**: Analyzing technology strategy, industry dynamics, and the role of socio-economic factors in shaping innovation and entrepreneurial ecosystems.
-- **Technology Strategy & Institutional Impacts**: Examining how information, institutions, and regulatory frameworks influence innovation, market dynamics, and the global diffusion of technology.
-  <br>
+- **AI & Human Decision-Making**
+- **Digital Platforms & Entrepreneurship**
+- **Innovation & Institutional Dynamics**
 
-For more detailed information on my publications and ongoing projects, please visit the [research](/research) section of my webpage or my [google scholar](https://scholar.google.com/citations?user=FvPXxs0AAAAJ) profile.
+My work has been published in *Strategic Management Journal*, *Research Policy*, *Strategic Entrepreneurship Journal*, and *Journal of Business Venturing*.
 
-If you are interested in my research, feel free to contact me via the email provided below.
+For more details, visit my [research page](/research) or [Google Scholar](https://scholar.google.com/citations?user=FvPXxs0AAAAJ).
+
+If you are interested in my research, feel free to reach out via email.
+
+<br>
+연구실에 관심 있는 학생은 [연구실 홈페이지](https://ditmlab.github.io)를 방문하거나 이메일로 문의해 주세요.

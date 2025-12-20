@@ -2,11 +2,31 @@
 layout: page
 permalink: /research/
 title: Research
-description: Please see more complete list of publications on <a href='https://scholar.google.com/citations?user=FvPXxs0AAAAJ&hl=en' style='color:#B509AC'> Google Scholar</a>.<br>The corresponding author is denoted by * .
+description: Please see more complete list of publications on <a href='https://scholar.google.com/citations?user=FvPXxs0AAAAJ&hl=en' class='scholar-link'>Google Scholar</a>.<br>The corresponding author is denoted by * .
 categories: ["Published Papers", "Working Papers", "Work-in-progress"]
 catprint: ["", "Published Papers", "Working Papers", "Work-in-progress", "Conferences", "Posters"]
 nav: true
 nav_order: 1
+_styles: |
+  .scholar-link,
+  .scholar-link:visited {
+    color: var(--global-theme-color) !important;
+    text-decoration: underline;
+  }
+
+  .scholar-link:hover {
+    color: var(--global-theme-color) !important;
+    text-decoration: underline;
+  }
+
+  [data-theme="dark"] .scholar-link,
+  [data-theme="dark"] .scholar-link:visited {
+    color: var(--global-theme-color) !important;
+  }
+
+  [data-theme="dark"] .scholar-link:hover {
+    color: var(--global-theme-color) !important;
+  }
 ---
 
 <!-- _pages/publications.md -->

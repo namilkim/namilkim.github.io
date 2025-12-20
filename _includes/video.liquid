@@ -50,6 +50,16 @@
       {% if include.poster %}
         poster="{{ include.poster }}"
       {% endif %}
+      {% if include.loading %}
+        loading="{{ include.loading }}"
+      {% else %}
+        loading="lazy"
+      {% endif %}
+      {% if include.preload %}
+        preload="{{ include.preload }}"
+      {% else %}
+        preload="metadata"
+      {% endif %}
     />
 
   {% else %}
@@ -89,6 +99,7 @@
       {% if include.title %}
         title="{{ include.title }}"
       {% endif %}
+      loading="lazy"
     />
   {% endif %}
   {% if include.caption %}

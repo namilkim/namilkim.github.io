@@ -12,5 +12,5 @@ cv_pdf: example_pdf.pdf
 
 <a href="/assets/pdf/Namil_Kim_CV.pdf">Download CV</a>
 
-<iframe src="/assets/pdf/Namil_Kim_CV.pdf?raw=1" style="width:100%; height:1000px; border:0;" scrolling="no"></iframe>
+<iframe src="/assets/pdf/Namil_Kim_CV.pdf#navpanes=0&scrollbar=0&view=FitH" style="width:100%; height:1000px; border:0;" scrolling="no"></iframe>
   </article>
