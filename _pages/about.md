@@ -29,7 +29,7 @@ My research investigates how digital technologies reshape decisions, markets, an
 - **Digital Platforms & Entrepreneurship**
 - **Innovation & Institutional Dynamics**
 
-My work has been published in *Strategic Management Journal*, *Research Policy*, *Strategic Entrepreneurship Journal*, and *Journal of Business Venturing*.
+My work has been published in _Strategic Management Journal_, _Research Policy_, _Strategic Entrepreneurship Journal_, and _Journal of Business Venturing_.
 
 For more details, visit my [research page](/research) or [Google Scholar](https://scholar.google.com/citations?user=FvPXxs0AAAAJ).
 
