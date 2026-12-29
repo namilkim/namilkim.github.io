@@ -1,0 +1,46 @@
+---
+layout: default
+title: CV
+section: cv
+lang: en
+permalink: /cv/
+---
+<section data-pdf-viewer aria-labelledby="cv-title">
+  <div class="cv-tools">
+    <div class="cv-controls wrap">
+      <h1 id="cv-title">Curriculum vitae</h1>
+      <div class="cv-modes" role="group" aria-label="CV format" hidden>
+        <button type="button" data-mode="read" aria-pressed="false"><span data-label="Reading view">Reading view</span></button>
+        <button type="button" data-mode="pdf" aria-pressed="false"><span data-label="PDF">PDF</span></button>
+      </div>
+      <div class="cv-manual" hidden>
+      <div class="cv-pagination" role="group" aria-label="Page navigation" hidden>
+        <button type="button" data-step="-1" aria-label="Previous page" title="Previous page">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 13 6-6 6 6"/></svg>
+        </button>
+        <span class="cv-count" aria-live="polite"></span>
+        <button type="button" data-step="1" aria-label="Next page" title="Next page">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 7 6 6 6-6"/></svg>
+        </button>
+      </div>
+      <div class="cv-zoom" role="group" aria-label="Document zoom" hidden>
+        <button type="button" data-zoom="-1" aria-label="Zoom out" title="Zoom out">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14"/></svg>
+        </button>
+        <button type="button" class="cv-fit" data-zoom="0" aria-label="Fit to width" title="Fit to width">100%</button>
+        <button type="button" data-zoom="1" aria-label="Zoom in" title="Zoom in">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3v14"/></svg>
+        </button>
+      </div>
+      </div>
+      <a class="cv-open" href="{{ site.data.profile.cv_pdf | relative_url }}" target="_blank" rel="noopener" aria-label="Original PDF, opens in a new tab">
+        Original PDF<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg>
+      </a>
+    </div>
+  </div>
+  <p class="cv-status" role="status">Use Original PDF to open this document.</p>
+  <article class="cv-reader" aria-label="Curriculum vitae in reading view" hidden></article>
+  <div class="cv-scroll" role="region" aria-label="CV pages" tabindex="0" hidden>
+    <div class="cv-pages"></div>
+  </div>
+</section>

@@ -1,0 +1,5 @@
+{% assign profile = site.data.profile %}
+<footer class="foot"><div class="wrap">
+  <p><strong>{{ profile.name | escape }}</strong><br>{{ profile.role | escape }}, {{ profile.department | escape }}, {{ profile.university | escape }}</p>
+  <p><a href="mailto:{{ profile.email | escape }}">{{ profile.email | escape }}</a></p>
+</div></footer>

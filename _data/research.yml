@@ -1,0 +1,270 @@
+# Every paper is entered once, under published or in_progress. Lists, years and counts are generated.
+# id              permanent address (#paper-...). Never change it, even when a project is published.
+# aliases         anchors used on the previous site. They forward to this paper.
+# selected        true places a published paper on the Selected list. Nothing else affects that list.
+# year            required under published. Omit it under in_progress.
+# authors         append * to a corresponding author.
+# korean_journal  true for a journal published in Korea, irrespective of the article language.
+# abstract        the published abstract, word for word.
+# managerial_label and managerial_abstract   second part of a two-part published abstract.
+# awards          status (Winner or Finalist) and name.
+# presentations   year and event per talk. short_name, for work in progress, appears under the authors.
+# notes           collapsible details such as Media coverage or Grant.
+# The papers shown under the home page questions are chosen in topics.yml, by id.
+published:
+    - id: paper-10-1016-j-technovation-2025-103381
+      title: "Unpacking digital servitization and firm performance in B2B manufacturing: Evidence from U.S. firms"
+      year: 2026
+      authors: ["Kiho Kwak", "Namil Kim", "Haneul Lee*"]
+      journal: "Technovation"
+      url: "https://doi.org/10.1016/j.technovation.2025.103381"
+      doi_url: "https://doi.org/10.1016/j.technovation.2025.103381"
+      abstract: "Digital servitization (DS) is a radical process of business model (BM) development by adopting digital technologies for servitization, particularly through offerings in B2B contexts that leverage a platformization strategy. This strategy–enabling value co-creation among manufacturers, customers, and partners–creates a competitive advantage for B2B firms. However, previous research has identified paradoxes in which these firms do not achieve the expected financial performance from investments in DS, referred to as the DS paradox. These paradoxes raise uncertainty about the short-term return on DS investments. In addition, little research has examined the various types of digital service offerings (DSOs) and their impact on firm performance. To address these gaps, we developed a measure of DS and constructed a typology of DSOs based on the level of DS orientation, using textual analysis of firm annual reports. We found an inverted U-shaped relationship between DS and firm profitability. We also observed heterogeneity in profitability across six DSOs. In doing so, we contribute to the studies of digital transformation in B2B sectors by clarifying the relationship between DS and firm profitability and by examining the variation in profitability across different types of DSOs, informed by intra- and interorganizational paradoxes inherent in DS."
+
+    - id: paper-content-supply-and-channel-activity-following-an-ai-disclosure-policy-evidence-from-the-youtube-ai-cover-market
+      title: "Content Supply and Channel Activity Following an AI Disclosure Policy: Evidence from the YouTube AI Cover Market"
+      year: 2026
+      authors: ["Haewon Sim", "Soobin Kim", "Namil Kim*"]
+      journal: "The Journal of the Korea Contents Association"
+      korean_journal: true
+      url: "https://doi.org/10.5392/JKCA.2026.26.08.703"
+      abstract: "This study examines changes in content supply and the upload activity of incumbent channels following the introduction of a platform disclosure policy for generative AI content. Using the policy announcement and implementation dates, we analyze weekly market trends and estimate changes in the upload activity of previously active channels through difference-in-differences, with human-performed vocal covers as the comparison group. We do not observe a declining post-policy trend in either the number of AI cover videos or the number of active AI cover channels. However, incumbent AI cover channels showed lower upload volume and uploading likelihood relative to vocal cover channels. These findings suggest that the AI disclosure policy changed incumbent creators’ behavior rather than reflected in a market-wide contraction, highlighting the distinct effects of platform AI governance at the market and supplier levels."
+
+    - id: paper-anti-labor-environments-and-employee-entrepreneurship-evidence-from-right-to-work-laws
+      aliases: [kim2022RTW]
+      title: "Anti-Labor Environments and Employee Entrepreneurship: Evidence from Right-To-Work Laws"
+      selected: true
+      year: 2025
+      authors: ["Daehyun Kim", "Namil Kim*", "Haemin Dennis Park"]
+      journal: "Strategic Entrepreneurship Journal (FT50)"
+      url: "https://onlinelibrary.wiley.com/doi/10.1002/sej.70006"
+      notes:
+        - label: "Media coverage"
+          text: "Strategic Management Explorer (SMS Explorer)"
+      abstract: "We explore how changes in labor unions and related labor environments affect employees’ likelihood of starting a new business. We suggest that the enactment of stringent anti-union laws reduces incentives for employees to stay with their respective workplaces and increases the attractiveness of becoming self-employed. Using the adoption of right-to-work (RTW) laws in Michigan and Indiana as a quasi-natural experiment, we find that the likelihood of employees becoming self-employed increased by 53% compared with that of states without RTW laws. Moreover, this tendency is more pronounced for blue-collar and low-wage workers who start unincorporated businesses. These findings offer novel insights on the relationship between anti-labor environments and necessity-driven entrepreneurship by focusing on individual-level incentives in non-knowledge-intensive sectors."
+      managerial_label: "Managerial Summary"
+      managerial_abstract: "Changes in employment conditions influence employees to consider starting their own businesses, yet our understanding of how these changes drive individuals toward entrepreneurship remains limited. This study explores how weakened labor union power affects workers’ engagement in entrepreneurial activities, with a focus on the types of employees impacted and the businesses that they start. By examining the adoption of RTW laws in Michigan and Indiana, we find that weakened labor union power disproportionately affects blue-collar and low-wage workers, increasing their likelihood of starting unincorporated businesses. These results suggest that managers and policymakers should consider the challenges faced by these workers and how changes in employment conditions may shape their career choices."
+
+    - id: paper-10-1002-smj-3694
+      aliases: [choi2025AIGo]
+      title: "How does artificial intelligence improve human decision-making? Evidence from the AI-powered Go program"
+      selected: true
+      year: 2025
+      authors: ["Sukwoong Choi", "Hyo Kang", "Namil Kim*", "Junsik Kim"]
+      journal: "Strategic Management Journal (UTD24, FT50)"
+      url: "https://onlinelibrary.wiley.com/doi/10.1002/smj.3694"
+      doi_url: "https://doi.org/10.1002/smj.3694"
+      awards:
+        - status: "Winner"
+          name: "Best Interdisciplinary Paper Award (Strategic Human Capital IG), SMS 2021"
+      presentations:
+        - year: 2021
+          event: "NBER Economics of Artificial Intelligence Conference"
+        - year: 2021
+          event: "MIT IDE Fall Seminar"
+        - year: 2021
+          event: "Conference on Artificial Intelligence, Machine Learning, and Business Analytics"
+        - year: 2022
+          event: "3rd AI and Strategy Consortium"
+        - year: 2022
+          event: "IP and Innovation (IPI) Seminar"
+        - year: 2022
+          event: "Wharton Technology and Innovation Conference"
+        - year: 2022
+          event: "1st Wharton/Columbia Management, Analytics, and Data (MAD) Conference"
+      notes:
+        - label: "Media coverage"
+          text: "MIT IDE Blog, State of AI Report 2021, The Chosun Ilbo (Leading Korean Daily Newspaper)"
+      abstract: "We study how humans learn from artificial intelligence (AI), leveraging an introduction of an AI-powered Go program (APG) that unexpectedly outperformed the best professional player. We compare the move quality of professional players to APG’s superior solutions around its public release. Our analysis of 749,190 moves demonstrates significant improvements in players’ move quality, especially in the early stages of the game where uncertainty is highest. This improvement was accompanied by a higher alignment with AI’s suggestions and a decreased number and magnitude of errors. Young players show greater improvement, suggesting potential inequality in learning from AI. Further, while players of all skill levels benefit, less skilled players gain higher marginal benefits. These findings have implications for managers seeking to adopt and utilize AI in their organizations."
+      managerial_label: "Managerial Abstract"
+      managerial_abstract: "We examine how professionals can learn from artificial intelligence (AI) by studying an AI-powered Go program (APG) that outperformed the best professional player. By analyzing 749,190 moves, we find that players’ move quality improved significantly, closely aligning with the AI’s recommendations. The number and magnitude of errors also decreased. This learning effect was particularly strong early in the game where decisions are more uncertain. Young players showed greater effect, suggesting that learning from AI may vary by age. While players of all skill levels benefited, those with less skill saw the greatest improvement. These findings highlight the instructional role of AI and offer guidance on how to effectively integrate AI into organizations to enhance worker performance across different age groups and skill levels."
+
+    - id: paper-the-dual-edges-of-ai-advancing-knowledge-while-reducing-diversity
+      aliases: [choi2025AIknowledge]
+      title: "The dual edges of AI: Advancing knowledge while reducing diversity"
+      selected: true
+      year: 2025
+      authors: ["Sukwoong Choi", "Hyo Kang", "Namil Kim*", "Junsik Kim"]
+      journal: "PNAS Nexus"
+      url: "https://academic.oup.com/pnasnexus/article/4/5/pgaf138/8124449"
+      awards:
+        - status: "Finalist"
+          name: "Best Paper Award, CIST 2023"
+      presentations:
+        - year: 2022
+          event: "Conference on Artificial Intelligence, Machine Learning, and Business Analytics"
+      abstract: "We study how the interaction between human professionals and AI in advancing knowledge, using professional Go matches from 2003 to 2021. In 2017, an AI-powered Go program (APG) far surpassed the best human player, and professional players began learning from AI. Such human–AI interaction paved a new way to reassess historical Go knowledge and create new knowledge. We analyze standard patterns (defined as a sequence of the first eight alternating moves) in about 15 million moves by over 1,700 players in nearly 70,000 professional Go games and find that, after APG, professional players significantly changed how they adopted different sets of moves. However, new knowledge catalyzed by AI comes at the expense of a reduced diversity in moves. Further, AI’s impact on knowledge creation is greater for highly skilled players; since AI does not explain, learning from AI requires the absorptive capacity of the top professionals."
+
+    - id: paper-10-1002-sej-1538
+      aliases: [kim2025Craigslist]
+      title: "How digital platforms affect local entrepreneurial activities: Evidence from the staggered entry of craigslist"
+      selected: true
+      year: 2025
+      authors: ["Daehyun Kim", "Yongwook Paik", "Namil Kim*"]
+      journal: "Strategic Entrepreneurship Journal (FT50)"
+      url: "https://sms.onlinelibrary.wiley.com/doi/full/10.1002/sej.1538"
+      doi_url: "https://doi.org/10.1002/sej.1538"
+      abstract: "Access to markets is critical for entrepreneurial success, yet many face significant barriers. This study argues that digital platforms functioning as peer-to-peer marketplaces can facilitate entrepreneurial activity by improving market access for new ventures. Using the staggered entry of Craigslist into various markets, we find that Craigslist’s entry increased local entrepreneurial activities, especially in low-income regions. Moreover, individuals from lower-income households, as well as Black and immigrant communities, were more likely to create new ventures following Craigslist’s entry. Firms founded after Craigslist’s entry were also smaller in size, potentially reflecting more efficient management, and primarily operated in B2C rather than B2B sectors. This study highlights how multisided platforms can empower individuals with limited market access and resources, ultimately democratizing entrepreneurship in the digital age."
+      managerial_label: "Managerial Summary"
+      managerial_abstract: "Access to markets is essential for entrepreneurs to succeed, yet many face significant challenges in starting and growing their businesses. This study demonstrates how digital platforms like Craigslist can help overcome these barriers and create opportunities for more people to participate in entrepreneurship. When Craigslist expanded to new locations, it increased small business activity, particularly in low-income areas. Individuals from lower-income households, as well as Black and immigrant communities, were especially likely to benefit from it when starting businesses. These businesses were smaller in size, potentially indicating more efficient management and more B2C-focused operations. This research underscores how digital platforms can make markets more accessible for traditionally disadvantaged groups, fostering a more inclusive entrepreneurial ecosystem."
+
+    - id: paper-the-impact-of-generative-ai-on-user-behavior-in-q-a-platforms-a-focus-on-utilitarian-information-seeking
+      title: "The Impact of Generative AI on User Behavior in Q&A Platforms: A Focus on Utilitarian Information Seeking"
+      year: 2025
+      authors: ["Haewon Sim", "Namil Kim*"]
+      journal: "Information Systems Review"
+      korean_journal: true
+      url: "https://doi.org/10.14329/isr.2025.27.4.443"
+      abstract: "This study empirically investigates how user questioning behavior on Q&A platforms has changed following the emergence of generative artificial intelligence (Generative AI), focused on ChatGPT. Focusing on the IT/Tech category of Naver Knowledge iN, we examine shifts in user behavior before and after the release of ChatGPT. The analysis investigates utilitarian keywords (coding, python, Java, C language) associated with functional problem solving. Employing a combination of the Synthetic Control Method and Difference-in-Differences analysis, we find a statistically significant decline in both the number of questions involving utilitarian keywords and the ratio of questions to searches following the adoption of generative AI. These findings suggest that users increasingly tend to accept AI-generated responses over human answers when faced with structured problem scenario. This indicates a shift in user questioning behavior within the Q&A platform. Based on the theory of algorithm aversion, this study empirically confirmed that user acceptance of AI is contingent on the characteristics of information. Therefore, it contributes to a deeper understanding of the structural transformation of the digital knowledge ecosystem and the evolving dynamics of human-AI interaction in the era of generative AI."
+
+    - id: paper-user-perception-changes-following-ai-agent-service-reorganization-a-time-series-impact-analysis-based-on-sentiment-and-topic
+      title: "User Perception Changes Following AI Agent Service Reorganization: A Time-Series Impact Analysis Based on Sentiment and Topic"
+      year: 2025
+      authors: ["Haram Lee", "Namil Kim*"]
+      journal: "Journal of Internet Electronic Commerce Research"
+      korean_journal: true
+      url: "https://doi.org/10.37272/JIECR.2025.8.25.4.79"
+      abstract: "With the rapid expansion of AI agent services, this study examines how service changes in SK Telecom's “Adot Phone” affect user perception. To investigate this, we analyzed Google Play Store review data using a combination of NLP techniques, including KoBERT-based sentiment analysis, Latent Dirichlet Allocation (LDA) topic modeling, and Interrupted Time Series Analysis to assess the impact of the service change. The results show that the service modification led to a notable drop in positive sentiment and a sharp increase in negative sentiment, largely due to core functionality issues and concerns about AI feature usability. The analysis also found that user discussions became increasingly focused on a smaller set of critical problems after the update. This study highlights the priority of service stability over technological innovation and offers a comprehensive framework for dynamically analyzing changes in user experience."
+
+    - id: paper-10-1016-j-respol-2024-105057
+      aliases: [yoon2024demo]
+      title: "Connecting the dots between democracy and innovation: The role of pro-market institutions and information processing"
+      selected: true
+      year: 2024
+      authors: ["Hyungseok Yoon", "Christopher Boudreaux", "Namil Kim*"]
+      journal: "Research Policy (FT50)"
+      url: "https://www.sciencedirect.com/science/article/pii/S0048733324001069"
+      doi_url: "https://doi.org/10.1016/j.respol.2024.105057"
+      abstract: "Prior studies examining the democracy-innovation relationship have reported mixed results. To resolve this tension, our framework grounded in information processing and institutional theory proposes two mechanisms through which democracy influences innovation—pro-market institutions and information processing. Our analysis reveals that democracy indirectly affects innovation primarily through information processing rather than pro-market institutions. While gradually or increasingly democratizing states tend to focus on adopting pro-market systems without considering information freedom (e.g., lifting censorship), our results underscore the importance of information processing for strengthening the democracy-innovation relationship. Our study extends the literature on national innovation rates by shedding light on the information processing implications of democratic institutions."
+
+    - id: paper-climate-impact-institutional-context-and-national-climate-change-adaptation-ip-protection-rates
+      aliases: [yoon2024climate]
+      title: "Climate impact, institutional context, and national climate change adaptation IP protection rates"
+      selected: true
+      year: 2024
+      authors: ["Hyungseok Yoon*", "Peter Tashman", "Mirko Benischke", "Jonathan Doh", "Namil Kim"]
+      journal: "Journal of Business Venturing (FT50)"
+      url: "https://doi.org/10.1016/j.jbusvent.2023.106359"
+      abstract: "We study how the physical effects of climate change motivate entrepreneurs to develop and protect climate change adaptation (CCA) intellectual property (IP) in heterogeneous ways across countries. Integrating the sustainable entrepreneurship literature with the attention-based view, we show that country-level climate impact redirects managerial attention to the disruptive potential of climate change and spurs the sector into action to pursue and protect CCA-related IP. We also find that strong intellectual-property rights regulations and environmental movements in countries strengthen this effect. Our results extend the sustainable entrepreneurship literature by showing how the geography of climate impact explains how CCA IP protection efforts are distributed globally."
+
+    - id: paper-industrial-leadership-changes-without-technological-discontinuity-modularization-institution-led-market-discontinuity-and-market-development-strategy
+      aliases: [kwak2022industrial]
+      title: "Industrial Leadership Changes without Technological Discontinuity: Modularization, Institution-Led Market Discontinuity, and Market Development Strategy"
+      year: 2022
+      authors: ["Kiho Kwak", "Namil Kim*"]
+      journal: "Technological Forecasting and Social Change"
+      url: "https://doi.org/10.1016/j.techfore.2022.121688"
+      abstract: "Previous studies on changes in industrial leadership, called “catch-up cycles,” focused on the critical role of technological disruption in the efforts by latecomers to forge ahead. However, we have recently witnessed leadership changes even in technologically mature sectors, such as industrial equipment, without technological discontinuity. To investigate changes in industrial leadership in these sectors, we propose a conceptual framework that emphasizes the role of modularization as a technology ladder for latecomers to narrow the technological gap with the frontier, institution-led market discontinuity by governments, and latecomers’ market development strategies. With this framework, we analyzed successive leadership changes in the Chinese excavator market, from Japan to Korea in the early and mid-2000s and from Korea to China after 2010. We advance our understanding of the catch-up phenomenon in business and society by describing the implications involved in latecomers’ leadership in mature sectors from a “non-Schumpeterian” perspective."
+
+    - id: paper-international-alliance-formations-the-role-of-brokerage-in-technology-competition-networks
+      aliases: [choi2022international]
+      title: "International alliance formations: The role of brokerage in technology competition networks"
+      year: 2022
+      authors: ["Sukwoong Choi", "Wonjoon Kim", "Namil Kim*"]
+      journal: "Journal of Business Research"
+      url: "https://doi.org/10.1016/j.jbusres.2022.02.007"
+      abstract: "International strategic alliances (ISAs) are an important strategic tool for local firms, and management scholars have long been interested in determining their drivers, such as brokerage positions, using social network theory. However, the different types of brokerage positions in competition networks have been underexplored. To fill this knowledge gap, we theorize that the information benefits of a brokerage position in competition networks are constrained, and this may significantly influence the alliance formation of a firm. In studying the U.S. telecommunications equipment manufacturing industry, we observe that as firms enter brokerage positions in competition networks, ISAs, particularly upstream ISAs, become more likely to form. Our findings imply that the properties of competition networks motivate local firms to search for external resources to decipher the codification or tacitness of information access from competitors."
+
+    - id: paper-concentrate-or-disperse-the-relationship-between-major-customer-concentration-and-supplier-profitability-and-the-moderating-role-of-insider-ownership
+      aliases: [kwak2020concentrate]
+      title: "Concentrate or disperse? The relationship between major customer concentration and supplier profitability and the moderating role of insider ownership"
+      year: 2020
+      authors: ["Kiho Kwak", "Namil Kim*"]
+      journal: "Journal of Business Research"
+      url: "https://doi.org/10.1016/j.jbusres.2019.09.033"
+      abstract: "Suppliers are concerned about the extent of customer concentration, which creates supplier’s operating efficiency (benefit) as well as major customer’s bargaining power (cost). When these suppliers are SMEs with resource deficiency, they are more concerned with how to balance this trade-off. Regarding the problem, we study the relationship between customer concentration and supplier profitability and the moderating role of insider ownership, the fraction of equity owned by firm’s insiders, on the relationship. We find that concentration by major customers has a U-shaped relationship with supplier profitability, and this relationship is attenuated as insider ownership increases. This implies that insider ownership can attenuate the bargaining power of major customers and strengthen the operating efficiency of suppliers. Our findings provide relevant evidence on the costs and benefits of concentration by major customers as well as theorize the moderating role of insider ownership from the perspectives of interest alignment and collaborative relationship marketing."
+
+    - id: paper-do-your-social-media-lead-you-to-make-social-deal-purchases-consumer-generated-social-referrals-for-sales-via-social-commerce
+      aliases: [kim2018your]
+      title: "Do your social media lead you to make social deal purchases? Consumer-generated social referrals for sales via social commerce"
+      year: 2018
+      authors: ["Namil Kim", "Wonjoon Kim*"]
+      journal: "International Journal of Information Management"
+      url: "https://doi.org/10.1016/j.ijinfomgt.2017.10.006"
+      abstract: "The advent of social commerce has resulted in a new business model for e-commerce. Although studies on this business model have increased over time, they have paid less attention to its core business model: consumer-generated social influence on sales on a social commerce site. Therefore, in this paper, we examine the effect on sales of social sharing, such as Facebook “likes” and Twitter tweets, which generate social influence, using data from major social commerce companies. We find that consumer-generated social referrals regarding deals significantly boost sales in social commerce. When we examine deals involved in national sales, this finding holds only for Facebook but not for tweets. These findings have the implication for managers that not all social referrals are meaningful in increasing sales for their business."
+
+    - id: paper-a-cross-national-study-of-knowledge-government-intervention-and-innovative-nascent-entrepreneurship
+      aliases: [yoon2018cross]
+      title: "A cross-national study of knowledge, government intervention, and innovative nascent entrepreneurship"
+      year: 2018
+      authors: ["Hyungseok David Yoon*", "Namil Kim", "Bernard Buisson", "Fred Phillips"]
+      journal: "Journal of Business Research"
+      url: "https://doi.org/10.1016/j.jbusres.2017.11.040"
+      notes:
+        - label: "Media coverage"
+          text: "Harvard Business Review France"
+      abstract: "Which kind of government intervention is needed to transform scientific and technological knowledge into innovative nascent entrepreneurship? We answer this question by drawing upon the knowledge spillover theory of entrepreneurship and institutional theory. We empirically examined the moderating effect of government intervention on the relation between knowledge and innovative nascent entrepreneurship with cross-country panel data on 47 countries from 2002 to 2012. Our results first show that a smaller government sector is required to transform technological knowledge into innovative nascent entrepreneurship. In addition, we found that a larger government sector and more regulation of credit, labor, and business increase the transformation of scientific knowledge into innovative nascent entrepreneurship. We contribute to understanding the role of government in transforming scientific and technological knowledge into innovative nascent entrepreneurship."
+
+    - id: paper-the-effect-of-patent-protection-on-firms-market-value-the-case-of-the-renewable-energy-sector
+      aliases: [kim2018effect]
+      title: "The effect of patent protection on firms’ market value: the case of the renewable energy sector"
+      year: 2018
+      authors: ["Daehyun Kim", "Namil Kim", "Wonjoon Kim*"]
+      journal: "Renewable and Sustainable Energy Reviews"
+      url: "https://doi.org/10.1016/j.rser.2017.08.001"
+      abstract: "In the renewable energy industry, technology development requires a large initial investment by firms and takes a long time. Thus, protecting patents in this industry has become an increasingly important issue in maintaining a company’s value. In this study, we examine how patent protection affects firms’ market value by analyzing the listed companies in South Korea in the renewable energy sector over a 35-year period (from 1980 to 2014). We find that simple patent counts are not a strong measure for explaining a firm’s financial success in this industry, whereas indices that represent a firm’s ability to protect patents (backward citation and patent family) positively and significantly affect the firm’s market value. This study suggests that patent protection is an important factor for companies in improving their economic value in the renewable energy sector."
+
+    - id: paper-a-study-on-substitutability-and-complementarity-of-music-downloading-and-streaming-and-the-moderating-role-of-lte-penetration-on-its-relationship
+      title: "A Study on Substitutability and Complementarity of Music Downloading and Streaming and the Moderating Role of LTE Penetration on Its Relationship"
+      year: 2018
+      authors: ["Kyeongseok Heo", "Sukwoong Choi", "Namil Kim*", "Wonjoon Kim"]
+      journal: "The Journal of the Korea Contents Association"
+      korean_journal: true
+      url: "https://doi.org/10.5392/JKCA.2018.18.05.490"
+      abstract: "Rapid technological innovation led by digitization has significantly changed the business of digital content goods, and has led to the emergence of new forms of services, such as music streaming. However, whether the streaming service is a threat to the traditional downloading service is still under debate. In this study, we examine whether music downloading is a substitute for or a complement to music streaming by investigating the moderating effects of LTE technology penetration. Using a unique dataset on the online music market from a dominant music platform in Korea, we found that music downloading services are complementary to music streaming services, but this complementary relationship is significantly and positively moderated by the introduction of LTE technology."
+
+    - id: paper-learning-from-others-failure-and-successful-innovation-in-entrepreneurship-evidence-from-france
+      title: "Learning from Others' Failure and Successful Innovation in Entrepreneurship: Evidence from France"
+      year: 2018
+      authors: ["Carole Hascoet", "Namil Kim", "Wonjoon Kim", "Jae Won Kang*"]
+      journal: "The Journal of Small Business Innovation"
+      korean_journal: true
+      url: "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002369636"
+      abstract: "People learn not only from their own success but also from others’ failure. However, we have limited understanding of whether this common knowledge also hold for entrepreneurs. To fill this gap, we analyze whether nascent entrepreneurs also learn from failure and successful innovation of other companies to create their own ventures. Using French firms data from 2010 to 2014, we find the empirical evidence of this kind of learning phenomena. Fixed effect regressions show the positive relationship between the number of entrepreneurs and the number of bankruptcy in a given region. The young and innovative enterprises also show the positive impact on the establishment of start-ups in a region."
+
+    - id: paper-the-effect-of-alliance-activity-on-patent-litigation-in-the-case-of-printed-electronics
+      title: "The Effect of Alliance Activity on Patent Litigation: In the Case of Printed Electronics"
+      year: 2018
+      authors: ["Minjeong Kang", "Jaewon Yoo", "Wonjoon Kim*", "Namil Kim"]
+      journal: "Journal of Korea Technology Innovation Society"
+      korean_journal: true
+      url: "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002336423"
+      abstract: "Patent litigation has been considered as a tool to protect and facilitate innovation. Ironically, yet, the misguided uses of patent litigation as a strategic tool for vigilance against competitors are acting as a hindrance for innovation. Previous studies show that the better the quality of a patent, the higher the chance of the patent being litigated. Therefore, it is particularly important for the innovating firms to take strategic precautions to minimize the risk of patent litigation. This study investigates the moderating role of firms’ past alliance experiences on the relationship between patent quality and patent litigation from the perspective of a defendant. A unique dataset on patents, infringement lawsuits, and firm performances in the printed electronics industry confirms that firms’ previous alliance experiences mitigate the impact of patent quality on infringement litigation. For instance, the results confirm that the presence of past alliance experience reduces the litigation rate by 33% for firms with median-quality patents. This paper makes two major contributions. First, it contributes to the literature on alliance experience by confirming its role as a reputation in mitigating future litigations. Second, this paper contributes to the literature on patent litigation by identifying a unique moderator, i.e., alliance experience, on the linkage between patent quality and litigation. An innovating firm is likely to become an alleged infringer under a false accusation. Therefore, this paper focuses on firms that partake in infringement lawsuits unwillingly. Despite the importance, to the best of our knowledge, this is the first study to investigate patent litigations from the perspective of defendants."
+
+    - id: paper-dynamic-patterns-of-industry-convergence-evidence-from-a-large-amount-of-unstructured-data
+      aliases: [kim2015dynamic]
+      title: "Dynamic patterns of industry convergence: Evidence from a large amount of unstructured data"
+      selected: true
+      year: 2015
+      authors: ["Namil Kim", "Hyeokseong Lee", "Wonjoon Kim*", "Hyunjong Lee", "Jong Hwan Suh"]
+      journal: "Research Policy (FT50)"
+      url: "https://doi.org/10.1016/j.respol.2015.02.001"
+      abstract: "Because of the accelerated life cycle in technology and correspondingly rapid technological saturation in markets, firms are not only accelerating the rate of technological innovation but also expanding the scope of their products or services by combining product or service features of other markets, which eventually leads to industry convergence. However, despite the significant impact of industry convergence on the economy, our understanding of the phenomenon is still limited because previous studies explored only a few cases and come largely from the technological perspective. Therefore, it is still questionable whether industry convergence is a general phenomenon that is prevalent across entire industries. In this paper, we analyze the phenomenon in entire U.S. industries, focusing on its trends and patterns. To do so, we conduct a co-occurrence-based analysis of text mining for a large volume of unstructured data – 2 million newspaper articles from 1989 to 2012 – and suggest using an industry convergence (IC) index based on normalized pointwise mutual information (PMI). We find that overall industry convergence is increasing over time. Moreover, the rate of the increase has been greater within industry than between industries at a given industry level. However, when we cluster the dynamic patterns of industry convergence among industry pairs, the patterns are mixed, and, while some industry groups are converging over time, others are stationary. These findings suggest that significant transformation is under way in the economy, but this phenomenon is not yet prevalent across entire industries. In addition, this study provides a method for anticipating the future direction of industry convergence."
+
+# Keep "in_progress: []" if this list is ever empty.
+in_progress:
+    - id: paper-ai-assisted-chest-radiography-and-physician-decision-making-in-the-emergency-department
+      aliases: [choi2022AIhospital]
+      title: "AI-assisted chest radiography and physician decision-making in the emergency department"
+      authors: ["Hyo Kang", "Hyun Joo Shin", "Sukwoong Choi", "Namil Kim*", "Eun-Kyung Kim*"]
+      notes:
+        - label: "Grant"
+          text: "Co-principal investigator, USC Marshall Institute for Outlier Research in Business Grant Program, “How Does AI Improve Human Decision-Making and Performance? Evidence from AI-powered X-ray Triage in University Hospitals” (with Hyo Kang and Sukwoong Choi) (2022-2023) ($19,400)"
+
+    - id: paper-adaptation-assurance-and-control-how-agentic-ai-reshapes-saas-markets
+      title: "Adaptation, Assurance, and Control: How Agentic AI Reshapes SaaS Markets"
+      authors: ["Namil Kim", "Sukwoong Choi"]
+      presentations:
+        - year: 2026
+          event: "International Conference on Information Systems (ICIS), Lisbon, Portugal"
+          short_name: "ICIS"
+      url: "https://aisel.aisnet.org/icis2026/orgstrategy/orgstrategy/21/"
+      abstract: "AI coding agents lower the cost of organization-specific software adaptation for both organizations and vendors, yet equal access need not produce symmetric sourcing effects. We model how residual control shapes adaptation investment when organization-specific changes cannot be fully specified in advance. Vendor control induces underinvestment that lowers joint value, and repricing cannot recover the lost surplus. Internal development therefore expands selectively, especially when adaptation matters more and governance burdens are lower. When the vendor offers low-assurance and assurance-certified options, higher agent capability reduces low-assurance demand and raises the assurance-certified share of remaining customers. Imperfect internal delegation weakens this shift, while better vendor-side specification and contracting can attenuate or locally reverse it. The model shows when symmetric access to agentic AI yields asymmetric sourcing responses across software categories."
+
+    - id: paper-competition-and-ai-investment
+      title: "Competition and AI Investment"
+      authors: ["Sukwoong Choi", "Taekyun Kim", "Gangmin Park", "Namil Kim*"]
+
+    - id: paper-lobby-and-privacy
+      title: "Lobby and Privacy"
+      authors: ["Namil Kim", "Olivier Bertrand", "Marie-Ann Betschinger", "Hyungseok David Yoon*"]

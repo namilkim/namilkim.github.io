@@ -1,0 +1,67 @@
+---
+layout: default
+---
+{% assign published = site.data.research.published %}
+{% assign progress = site.data.research.in_progress %}
+{% assign selected = published | where_exp: 'paper', 'paper.selected' %}
+{% assign total = published.size | plus: progress.size %}
+{% case page.view %}
+{% when 'selected' %}{% assign papers = selected %}
+{% when 'all' %}{% assign papers = published %}
+{% else %}{% assign papers = '' | split: ',' %}
+{% endcase %}
+{% assign years = papers | group_by: 'year' | sort: 'name' | reverse %}
+{% assign all_url = '/research/all/' | relative_url %}
+{% assign scholar = site.data.profile.profiles.first.links | where: 'label', 'Google Scholar' | first %}
+<div class="research" data-view="{{ page.view }}">
+  <header class="head wrap">
+    <h1>Research</h1>
+    <p class="head-links">
+      <a href="{{ '/' | relative_url }}#research-questions">Research questions</a>
+      <a href="{{ scholar.url | escape }}">Google Scholar</a>
+    </p>
+  </header>
+  <nav class="filter wrap" aria-label="Research lists">
+    <a href="{{ '/research/' | relative_url }}"{% if page.view == 'selected' %} aria-current="page"{% endif %}><span data-label="Selected">Selected</span> <span class="count">{{ selected.size }}</span></a>
+    {% if progress.size > 0 or page.view == 'progress' %}
+    <a href="{{ '/research/work-in-progress/' | relative_url }}"{% if page.view == 'progress' %} aria-current="page"{% endif %}><span data-label="Work in Progress">Work in Progress</span> <span class="count">{{ progress.size }}</span></a>
+    {% endif %}
+    {% if page.view == 'all' %}
+    <a href="{{ all_url }}" aria-current="page"><span data-label="All">All</span> <span class="count">{{ total }}</span></a>
+    {% endif %}
+  </nav>
+  {% if page.view != 'progress' %}
+  <div class="list-meta wrap">
+    {% if page.view == 'all' %}
+    <p class="split">{{ published.size }} published{% if progress.size > 0 %} · <a href="#in-progress">{{ progress.size }} in progress</a>{% endif %}</p>
+    <nav class="jumps" aria-label="Jump to">
+      {% for year in years %}<a href="#year-{{ year.name }}">{{ year.name }}</a>{% endfor %}
+    </nav>
+    {% endif %}
+    <p class="corresp">* Corresponding author</p>
+  </div>
+  {% endif %}
+  {% for year in years %}
+    <section class="year wrap" id="year-{{ year.name }}" aria-labelledby="heading-{{ year.name }}">
+      <h2 id="heading-{{ year.name }}">{{ year.name }}</h2>
+      <div>
+        {% for paper in year.items %}{% include personal-paper.html paper=paper progress=false %}{% endfor %}
+      </div>
+    </section>
+  {% endfor %}
+  {% if page.view != 'selected' and progress.size > 0 %}
+    <section class="year wrap" id="in-progress" aria-labelledby="heading-in-progress">
+      <h2 id="heading-in-progress"{% if page.view == 'progress' %} class="sr-only"{% endif %}>In progress</h2>
+      <div>
+        {% for paper in progress %}{% include personal-paper.html paper=paper progress=true %}{% endfor %}
+      </div>
+    </section>
+  {% endif %}
+  {% if page.view == 'progress' and progress.size == 0 %}
+    <p class="wrap papers-empty">No projects are listed at present.</p>
+  {% endif %}
+  <p class="wrap list-end">
+    {% if page.view == 'all' %}<a class="to-top" href="#top">Back to top</a>{% else %}<a class="to-all" href="{{ all_url }}">View all research ({{ total }})</a>{% endif %}
+  </p>
+</div>
+{% include paper-routes.html %}

@@ -1,0 +1,59 @@
+# Shared identity. The header, footer, home page, page titles, descriptions and CV link read this file.
+name: "Namil Kim"
+role: "Associate Professor"
+department: "Graduate School of Information"
+department_url: "https://gsi.yonsei.ac.kr"
+university: "Yonsei University"
+email: namil.kim@yonsei.ac.kr
+bio: "I study how AI changes work and decision-making, how digital platforms shape markets, and how firms and entrepreneurs respond to technological and institutional change."
+# Completes the search description "Namil Kim, Associate Professor at ..., studies ..."
+research_fields: "AI and decision-making, digital platforms, entrepreneurship, and innovation"
+# Completes "My work has appeared in ..."
+journals:
+  - "Strategic Management Journal"
+  - "Research Policy"
+  - "Strategic Entrepreneurship Journal"
+  - "Journal of Business Venturing"
+# The design reserves a 3:4 portrait. Replace the JPEG in place. No size entry is needed.
+portrait:
+  source: /assets/media/prof_pic.jpg
+cv_pdf: /assets/pdf/Namil_Kim_CV.pdf
+lab:
+  name: "Digital Innovation and Technology Management"
+  acronym: "DITM"
+  url_en: "https://ditmlab.yonsei.ac.kr/en/"
+  url_ko: "https://ditmlab.yonsei.ac.kr/"
+# Google Scholar must stay in the first group. The home and Research pages also link to it.
+profiles:
+  - group: "Academic profiles"
+    links:
+      - label: "ORCID"
+        url: "https://orcid.org/0000-0002-2689-014X"
+      - label: "Google Scholar"
+        url: "https://scholar.google.com/citations?user=FvPXxs0AAAAJ"
+      - label: "Web of Science"
+        url: "https://www.webofscience.com/wos/author/rid/J-9642-2015"
+      - label: "ResearchGate"
+        url: "https://www.researchgate.net/profile/Namil-Kim-2/"
+      - label: "Scopus"
+        url: "https://www.scopus.com/authid/detail.uri?authorId=56798711700"
+      - label: "SSRN"
+        url: "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=2323170"
+  - group: "Other profiles"
+    links:
+      - label: "GitHub"
+        url: "https://github.com/namilkim"
+      - label: "LinkedIn"
+        url: "https://www.linkedin.com/in/namil-kim-726b5992"
+      - label: "X"
+        url: "https://x.com/kim_namil"
+# Author names exactly as written in research.yml, without the asterisk.
+coauthors:
+  "Daehyun Kim": "https://daehyunkim.me"
+  "Haemin Dennis Park": "https://sites.google.com/view/hdp323"
+  "Sukwoong Choi": "https://sukwoongchoi.github.io"
+  "Hyo Kang": "https://hyokang.com"
+  "Junsik Kim": "https://sites.google.com/site/jskimcv/"
+  "Hyungseok Yoon": "https://pure.york.ac.uk/portal/en/persons/david-yoon/"
+  "Wonjoon Kim": "http://wjkim.kaist.ac.kr"
+  "Hyungseok David Yoon": "https://pure.york.ac.uk/portal/en/persons/david-yoon/"

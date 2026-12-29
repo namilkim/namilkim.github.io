@@ -1,0 +1,17 @@
+{% comment %}
+  _tools/portrait.rb makes smaller WebP copies. They are used only if both exist and are not older
+  than the source photo. Otherwise the page shows the source photo itself.
+{% endcomment %}
+{% assign person = site.data.profile %}
+{% assign original = site.static_files | where: 'path', person.portrait.source | first %}
+{% assign small = site.static_files | where: 'path', '/assets/media/generated/prof_pic-330.webp' | first %}
+{% assign large = site.static_files | where: 'path', '/assets/media/generated/prof_pic-660.webp' | first %}
+{% assign original_time = original.modified_time | date: '%s' | plus: 0 %}
+{% assign small_time = small.modified_time | date: '%s' | plus: 0 %}
+{% assign large_time = large.modified_time | date: '%s' | plus: 0 %}
+<picture>
+  {% if small and large and small_time >= original_time and large_time >= original_time %}
+  <source type="image/webp" srcset="{{ small.path | relative_url }} 330w, {{ large.path | relative_url }} 660w" sizes="(min-width:800px) 330px, (min-width:600px) 224px, 148px">
+  {% endif %}
+  <img src="{{ person.portrait.source | relative_url }}" width="330" height="440" alt="Portrait of {{ person.name | escape }}">
+</picture>

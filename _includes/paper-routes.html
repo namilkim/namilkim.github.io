@@ -1,0 +1,20 @@
+{%- comment -%} Tells site.js which list holds a paper and where the anchors of the previous site went. {%- endcomment -%}
+{%- assign published = site.data.research.published -%}
+{%- assign progress = site.data.research.in_progress -%}
+{%- assign selected = published | where_exp: 'paper', 'paper.selected' -%}
+{%- assign records = published | concat: progress -%}
+{%- assign comma = '' -%}
+<script type="application/json" id="paper-routes">
+{"lists":{
+"selected":{"url":{{ '/research/' | relative_url | jsonify }},"ids":{{ selected | map: 'id' | jsonify }}},
+"progress":{"url":{{ '/research/work-in-progress/' | relative_url | jsonify }},"ids":{{ progress | map: 'id' | jsonify }}},
+"all":{"url":{{ '/research/all/' | relative_url | jsonify }},"ids":{{ published | map: 'id' | jsonify }}}
+},
+"aliases":{
+{%- for paper in records -%}
+{%- for alias in paper.aliases -%}
+{{ comma }}{{ alias | jsonify }}:{{ paper.id | jsonify }}{%- assign comma = ',' -%}
+{%- endfor -%}
+{%- endfor -%}
+}}
+</script>

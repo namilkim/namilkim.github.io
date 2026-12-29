@@ -1,0 +1,75 @@
+{% comment %} One paper on a Research list. Pass progress=true for work in progress. {% endcomment %}
+{% assign item = include.paper %}
+{% assign people = item.authors.size %}
+<article class="pub" id="{{ item.id }}" tabindex="-1">
+  <h3>{% if item.url %}<a href="{{ item.url | escape }}">{{ item.title | escape }}</a>{% else %}{{ item.title | escape }}{% endif %}</h3>
+  <p class="authors">
+    {%- for author in item.authors -%}
+      {%- assign name = author | remove: '*' -%}
+      {%- assign profile_url = site.data.profile.coauthors[name] -%}
+      {%- unless forloop.first %}{{ ' ' }}{% endunless -%}
+      <span class="keep">
+        {%- if forloop.last and people > 1 -%}and {% endif -%}
+        {%- if name == site.data.profile.name -%}
+          <strong>{{ author | escape }}</strong>
+        {%- elsif profile_url -%}
+          <a href="{{ profile_url | escape }}">{{ author | escape }}</a>
+        {%- else -%}
+          {{ author | escape }}
+        {%- endif -%}
+        {%- if people > 2 -%}{%- unless forloop.last -%},{%- endunless -%}{%- endif -%}
+      </span>
+    {%- endfor -%}
+  </p>
+  {% if item.journal %}
+    {% assign journal = item.journal | split: ' (' %}
+    <p class="journal"><em>{{ journal.first | escape }}</em>{% if journal.size > 1 %} ({{ journal.last | escape }}{% endif %}{% if item.korean_journal %} <span class="keep">(Korean journal)</span>{% endif %}</p>
+  {% endif %}
+  {% if include.progress %}
+    {% for talk in item.presentations %}{% if talk.short_name %}<p class="journal"><em>{{ talk.short_name | escape }} {{ talk.year }}</em></p>{% endif %}{% endfor %}
+  {% endif %}
+  {% for award in item.awards %}
+    <p class="recognition"><strong>{{ award.status | escape }}</strong>, {{ award.name | escape }}</p>
+  {% endfor %}
+  {% if item.abstract or item.presentations or item.notes %}
+    <div class="paper-actions">
+      {% if item.abstract %}
+        <details name="actions-{{ item.id }}" class="more">
+          <summary aria-label="Abstract for {{ item.title | escape }}"><span class="act">Abstract</span></summary>
+          {% if item.managerial_abstract %}
+            <p><strong>Research Summary</strong> {{ item.abstract | escape }}</p>
+            <p><strong>{{ item.managerial_label | default: 'Managerial Summary' | escape }}</strong> {{ item.managerial_abstract | escape }}</p>
+          {% else %}
+            <p>{{ item.abstract | escape }}</p>
+          {% endif %}
+        </details>
+      {% endif %}
+      {% if item.presentations %}
+        {% assign meetings = item.presentations | group_by: 'year' | sort: 'name' | reverse %}
+        <details name="actions-{{ item.id }}" class="presentations">
+          <summary aria-label="Presentations for {{ item.title | escape }}"><span class="act">Presentations</span></summary>
+          <dl>
+            {% for meeting in meetings %}
+              <div>
+                <dt>{{ meeting.name | escape }}</dt>
+                <dd>
+                  <ul>
+                    {% for talk in meeting.items %}<li>{{ talk.event | escape }}</li>{% endfor %}
+                  </ul>
+                </dd>
+              </div>
+            {% endfor %}
+          </dl>
+        </details>
+      {% endif %}
+      {% for note in item.notes %}
+        {% assign label = note.label %}
+        {% if label == 'Grant' %}{% assign label = 'Grant details' %}{% endif %}
+        <details name="actions-{{ item.id }}" class="notes">
+          <summary aria-label="{{ label | escape }} for {{ item.title | escape }}"><span class="act">{% if label == 'Media coverage' %}Media<span class="coverage"> coverage</span>{% else %}{{ label | escape }}{% endif %}</span></summary>
+          <p>{{ note.text | escape }}</p>
+        </details>
+      {% endfor %}
+    </div>
+  {% endif %}
+</article>

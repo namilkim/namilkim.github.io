@@ -1,0 +1,8 @@
+<header class="top"><div class="wrap">
+  <a class="brand" href="{{ '/' | relative_url }}"><strong>{{ site.data.profile.name | escape }}</strong></a>
+  <nav aria-label="Main">
+    <a href="{{ '/' | relative_url }}"{% if page.section == 'me' %} aria-current="page"{% endif %}><span data-label="About">About</span></a>
+    <a href="{{ '/research/' | relative_url }}"{% if page.section == 'research' %} aria-current="page"{% endif %}><span data-label="Research">Research</span></a>
+    <a href="{{ '/cv/' | relative_url }}"{% if page.section == 'cv' %} aria-current="page"{% endif %}><span data-label="CV">CV</span></a>
+  </nav>
+</div></header>

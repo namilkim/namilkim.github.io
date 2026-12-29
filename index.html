@@ -1,0 +1,56 @@
+---
+layout: default
+section: me
+lang: en
+permalink: /
+---
+{% assign profile = site.data.profile %}
+{% assign lab = profile.lab %}
+{% assign scholar = profile.profiles.first.links | where: 'label', 'Google Scholar' | first %}
+{% capture journal_line %}My work has appeared in {% for journal in profile.journals %}{% if forloop.last %}and {% endif %}<span class="keep"><em>{{ journal | escape }}</em>{% if forloop.last %}.{% else %},{% endif %}</span>{% unless forloop.last %} {% endunless %}{% endfor %}{% endcapture %}
+<section class="bio" aria-labelledby="profile-title">
+  <div class="wrap">
+    {% include portrait.html %}
+    <div class="bio-id">
+      <h1 id="profile-title">{{ profile.name | escape }}</h1>
+      <p>{{ profile.role | escape }}<br><a href="{{ profile.department_url | escape }}">{{ profile.department | escape }}</a><br>{{ profile.university | escape }}</p>
+    </div>
+    <div class="bio-work">
+      <p class="focus">{{ profile.bio | escape }}</p>
+      <p class="journals">{{ journal_line }}</p>
+      <div class="bio-links">
+        <a href="mailto:{{ profile.email | escape }}">Email</a>
+        <a href="{{ '/research/' | relative_url }}">Papers</a>
+        <a href="{{ scholar.url | escape }}">Google Scholar</a>
+        <a href="{{ lab.url_en | escape }}">{{ lab.acronym | escape }} Lab</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="asks" id="asks-title" aria-labelledby="research-questions">
+  <h2 class="wrap" id="research-questions">Research questions</h2>
+  {% for topic in site.data.topics %}{% include topic.html topic=topic %}{% endfor %}
+  <p class="wrap journals">{{ journal_line }}</p>
+  <p class="wrap all"><a href="{{ '/research/' | relative_url }}">Selected papers and abstracts</a></p>
+</section>
+
+<section class="contact wrap" aria-labelledby="contact-title">
+  <div>
+    <h2 id="contact-title">Contact</h2>
+    <p>If my research interests you, please write to me. I welcome new collaborators.</p>
+  </div>
+  <dl class="facts">
+    <div><dt>Email</dt><dd><a href="mailto:{{ profile.email | escape }}">{{ profile.email | escape }}</a></dd></div>
+    <div><dt>Lab</dt><dd>
+      <p>I lead the <a href="{{ lab.url_en | escape }}">{{ lab.name | escape }} ({{ lab.acronym | escape }}) Lab</a> at Yonsei.</p>
+      <p lang="ko">석·박사 과정을 고려하는 분은 <a href="{{ lab.url_ko | escape }}">연구실 홈페이지</a>를 살펴보신 뒤, 간단한 자기소개와 관심 연구 주제를 <a href="mailto:{{ profile.email | escape }}">이메일</a>로 보내 주세요.</p>
+    </dd></div>
+    <div><dt>Profiles</dt><dd>
+      {% for set in profile.profiles %}<ul class="links" aria-label="{{ set.group | escape }}">
+        {% for item in set.links %}<li><a href="{{ item.url | escape }}">{{ item.label | escape }}</a></li>{% endfor %}
+      </ul>{% endfor %}
+    </dd></div>
+  </dl>
+</section>
+{% include paper-routes.html %}

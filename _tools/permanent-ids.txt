@@ -1,0 +1,26 @@
+# Addresses that must keep working: paper id, then the anchor used on the previous site, if any.
+# check.rb fails if one disappears from _data/research.yml. These are the original links. No edit is needed when adding a paper.
+paper-10-1016-j-technovation-2025-103381
+paper-content-supply-and-channel-activity-following-an-ai-disclosure-policy-evidence-from-the-youtube-ai-cover-market
+paper-anti-labor-environments-and-employee-entrepreneurship-evidence-from-right-to-work-laws kim2022RTW
+paper-10-1002-smj-3694 choi2025AIGo
+paper-the-dual-edges-of-ai-advancing-knowledge-while-reducing-diversity choi2025AIknowledge
+paper-10-1002-sej-1538 kim2025Craigslist
+paper-the-impact-of-generative-ai-on-user-behavior-in-q-a-platforms-a-focus-on-utilitarian-information-seeking
+paper-user-perception-changes-following-ai-agent-service-reorganization-a-time-series-impact-analysis-based-on-sentiment-and-topic
+paper-10-1016-j-respol-2024-105057 yoon2024demo
+paper-climate-impact-institutional-context-and-national-climate-change-adaptation-ip-protection-rates yoon2024climate
+paper-industrial-leadership-changes-without-technological-discontinuity-modularization-institution-led-market-discontinuity-and-market-development-strategy kwak2022industrial
+paper-international-alliance-formations-the-role-of-brokerage-in-technology-competition-networks choi2022international
+paper-concentrate-or-disperse-the-relationship-between-major-customer-concentration-and-supplier-profitability-and-the-moderating-role-of-insider-ownership kwak2020concentrate
+paper-do-your-social-media-lead-you-to-make-social-deal-purchases-consumer-generated-social-referrals-for-sales-via-social-commerce kim2018your
+paper-a-cross-national-study-of-knowledge-government-intervention-and-innovative-nascent-entrepreneurship yoon2018cross
+paper-the-effect-of-patent-protection-on-firms-market-value-the-case-of-the-renewable-energy-sector kim2018effect
+paper-a-study-on-substitutability-and-complementarity-of-music-downloading-and-streaming-and-the-moderating-role-of-lte-penetration-on-its-relationship
+paper-learning-from-others-failure-and-successful-innovation-in-entrepreneurship-evidence-from-france
+paper-the-effect-of-alliance-activity-on-patent-litigation-in-the-case-of-printed-electronics
+paper-dynamic-patterns-of-industry-convergence-evidence-from-a-large-amount-of-unstructured-data kim2015dynamic
+paper-ai-assisted-chest-radiography-and-physician-decision-making-in-the-emergency-department choi2022AIhospital
+paper-adaptation-assurance-and-control-how-agentic-ai-reshapes-saas-markets
+paper-competition-and-ai-investment
+paper-lobby-and-privacy

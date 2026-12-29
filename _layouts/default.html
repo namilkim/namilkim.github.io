@@ -1,0 +1,31 @@
+{%- assign profile = site.data.profile -%}
+{%- assign version = site.time | date: '%s' -%}
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>{% if page.section != 'me' %}{{ page.title | escape }} | {% endif %}{{ profile.name | escape }}, {{ profile.university | escape }}</title>
+  <meta name="description" content="{% include description.html %}">
+  <link rel="canonical" href="{{ page.moved_to | default: page.url | absolute_url }}">
+  {% if site.google_site_verification %}<meta name="google-site-verification" content="{{ site.google_site_verification | escape }}">{% endif %}
+  {% if page.moved_to %}
+  <meta name="robots" content="noindex">
+  <noscript><meta http-equiv="refresh" content="0;url={{ page.moved_to | relative_url }}"></noscript>
+  {% endif %}
+  <link rel="preload" href="{{ '/assets/fonts/source-sans-3-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ version }}">
+  <script defer src="{{ '/assets/js/site.js' | relative_url }}?v={{ version }}"></script>
+  {% if page.section == 'cv' %}
+  <link rel="stylesheet" href="{{ '/assets/css/cv.css' | relative_url }}?v={{ version }}">
+  <script type="module" src="{{ '/assets/js/cv.mjs' | relative_url }}?v={{ version }}"></script>
+  {% endif %}
+  {% include analytics.html %}
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  {% include header.html %}
+  <main id="main" tabindex="-1">{{ content }}</main>
+  {% include footer.html %}
+</body>
+</html>

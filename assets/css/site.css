@@ -1,0 +1,345 @@
+/* Namil Kim. Shares colors, type and rules with the DITM Lab site.
+   Small screens first, then 600px, 800px and 1000px.
+   --face is the portrait column and --col the gap beside it. From 600px the diagrams, and from
+   1000px the contact heading, use the same two values, so the text beside them lines up.
+   Change the portrait size only in the --face lines below. */
+
+@font-face{
+font-family:'Source Sans 3 Latin';
+src:url('../fonts/source-sans-3-latin.woff2') format('woff2');
+font-weight:200 900;
+font-style:normal;
+font-display:swap;
+ascent-override:95.2%;
+descent-override:24.1%;
+line-gap-override:0%;
+unicode-range:U+0020-007E,U+00A0-00FF,U+0131,U+0152-0153,U+2009-200A,U+2010-2015,U+2018-201E,U+2020-2022,U+2026,U+202F,U+2032-2033,U+2039-203A,U+20AC,U+2122,U+2212;
+}
+
+:root{
+--blue:#003876;--deep:#00244e;--pale:#c3d6ec;--tint:#e3ecf6;--paper:#fff;--ink:#142131;--muted:#4b5b6f;--line:#c9d4e0;--under:#6a87a4;--focus:#0a66c8;
+--latin:'Source Sans 3 Latin','Avenir Next',Avenir,'Segoe UI Variable Text','Segoe UI','Helvetica Neue','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+--gut:max(20px,env(safe-area-inset-left),env(safe-area-inset-right));--wrap:1200px;--edge:max(var(--gut),(100% - var(--wrap))/2);
+--bar:64px;--face:clamp(104px,32vw,148px);--col:32px;--out:cubic-bezier(.2,.8,.2,1);
+}
+@media (max-width:359px){:root{--face:94px}}
+@media (min-width:600px){:root{--bar:72px;--face:clamp(156px,26vw,224px)}}
+@media (min-width:800px){:root{--face:clamp(240px,24.2vw,330px)}}
+@media (min-width:1000px){:root{--col:clamp(48px,5vw,64px)}}
+
+/* Base */
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{overflow-x:clip;scroll-padding-top:calc(var(--bar) + 16px);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;overflow-x:clip;background:var(--paper);color:var(--ink);font:400 1.125rem/1.52 var(--latin);overflow-wrap:break-word}
+h1,h2,h3,h4,p,ul,dl,dd,figure{margin:0}
+h1,h2,h3,h4{min-width:0;font-weight:600;line-height:1.3;text-wrap:balance}
+h1{color:var(--blue);letter-spacing:-.018em}
+h2{font-size:clamp(1.625rem,1.5rem + .4vw,1.75rem);line-height:1.25;letter-spacing:-.01em}
+strong,b{font-weight:600}
+p{text-wrap:pretty}
+ul{padding:0;list-style:none}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.22em}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+main:focus{outline:0}
+.wrap{width:min(var(--wrap),100% - 2*var(--gut));margin-inline:auto}
+.skip{position:absolute;left:8px;top:-80px;z-index:20;padding:12px 16px;background:var(--paper)}
+.skip:focus{top:8px}
+/* Names and journals stay on one line, unless they are wider than the column. */
+.keep{display:inline-block;max-width:100%}
+/* Reserve the bold width, so the current page or list never moves its neighbors. */
+[data-label]{display:inline-grid}
+[data-label]::after{content:attr(data-label);height:0;overflow:hidden;visibility:hidden;font-weight:650}
+
+/* Plus and minus, drawn as two bars so they stay sharp and centered */
+summary{list-style:none;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:var(--plus);height:var(--plus);background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 100% no-repeat;transition:background-size .16s var(--out)}
+[open]>summary::after{background-size:100% 2px,2px 0}
+
+/* Header */
+.top{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}
+.top>.wrap{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:var(--bar)}
+.brand{display:grid;align-items:center;min-height:44px;flex:none;padding-block:8px;color:var(--blue);white-space:nowrap;text-decoration:none}
+.brand strong{font-size:1.25rem;line-height:1.3;letter-spacing:-.01em}
+.top nav{display:flex}
+.top nav a{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 8px;font-size:1rem;font-weight:500;white-space:nowrap;text-decoration:none}
+.top nav a:last-child{margin-right:-8px}
+.top nav [data-label]{justify-items:center}
+.top nav a[aria-current]{color:var(--blue);font-weight:600;box-shadow:inset 0 -3px var(--blue)}
+
+/* Academic profile. Keep the name next to the portrait at every width. */
+.bio{background:var(--tint)}
+.bio>.wrap{display:grid;grid-template-columns:var(--face) minmax(0,1fr);align-items:center;column-gap:clamp(16px,5vw,28px);row-gap:20px;padding-block:28px 20px}
+.bio picture{display:contents}
+.bio source{display:none}
+.bio img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 35%}
+.bio h1{font-size:clamp(1.65rem,8vw,2.25rem);line-height:1.08;letter-spacing:-.025em}
+.bio-id p{font-size:clamp(1rem,4.2vw,1.125rem);line-height:1.38;margin-top:10px}
+.bio-id a{text-decoration-color:var(--under);text-underline-offset:3px}
+.bio-work{grid-column:1/-1}
+.focus{max-width:38em;color:var(--deep);font-size:clamp(1.2rem,4.8vw,1.42rem);line-height:1.38;font-weight:500}
+.journals{margin-top:14px;max-width:42em;color:#293e55;font-size:1.0625rem;line-height:1.48}
+.bio-links{display:flex;align-items:center;flex-wrap:wrap;gap:0 clamp(14px,4.6vw,26px);margin-top:12px}
+.bio-links a{display:inline-flex;align-items:center;min-width:44px;min-height:44px;color:var(--blue);font-size:1.0625rem;font-weight:600;text-decoration-color:var(--under);text-underline-offset:5px}
+.bio a:hover{text-decoration-color:currentColor}
+@media (min-width:360px) and (max-width:374px){
+  .bio-links{column-gap:14px}
+  .bio-links a{font-size:1rem}
+}
+@media (max-width:359px){
+  .bio>.wrap{column-gap:14px}
+  .bio-links{display:grid;grid-template-columns:max-content max-content;column-gap:28px}.bio-links a{font-size:1rem;justify-self:start}
+}
+@media(min-width:600px){
+  .bio>.wrap{column-gap:var(--col);row-gap:22px;padding-block:32px 22px}
+  .bio h1{font-size:2.65rem}
+  .bio-id p{font-size:1.23rem;line-height:1.4}
+  .journals{font-size:1.125rem}
+}
+@media(min-width:800px){
+  .bio{background:linear-gradient(to right,var(--paper) 0 var(--edge),var(--tint) var(--edge))}
+  .bio>.wrap{grid-template-rows:auto auto;row-gap:18px;align-content:center;align-items:start;padding-block:0}
+  .bio img{grid-row:1/3;align-self:center}
+  .bio-id{grid-area:1/2;align-self:end;padding-top:24px}
+  .bio-id p{font-size:1.25rem;line-height:1.35;margin-top:9px}
+  .bio h1{font-size:clamp(2.6rem,3.6vw,3rem)}
+  .bio-work{grid-area:2/2;align-self:start;padding-bottom:14px}
+  .bio-links{margin-top:14px;column-gap:26px}
+  .bio-links a{font-size:1.125rem}
+  .focus{font-size:clamp(1.25rem,1.74vw,1.45rem);line-height:1.36}
+}
+@media(min-width:800px) and (max-width:1050px){
+  .bio>.wrap{row-gap:12px}
+  .bio-id p{font-size:1.125rem}
+  .journals{font-size:1.04rem;margin-top:12px}
+  .bio-links{margin-top:6px}
+}
+
+/* Home: questions that open in place */
+.asks{padding-block:40px 0}
+.asks h2{margin-bottom:18px}
+.ask>summary{--plus:18px;display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:16px;border-top:1px solid var(--line);color:var(--blue)}
+.ask:last-of-type:not([open])>summary{border-bottom:1px solid var(--line)}
+.ask[open]+.ask>summary{border-top-color:transparent}
+.ask h3{font-size:clamp(1.1875rem,1.04rem + .55vw,1.5625rem);letter-spacing:-.006em}
+.panel{padding-block:28px 36px;background:var(--tint)}
+.panel>.wrap{display:grid;gap:24px var(--col);align-items:center}
+.panel h4{margin-bottom:8px;color:var(--blue);font-size:1.25rem}
+.panel p{max-width:40em}
+.art{width:100%;max-width:224px;fill:none;stroke:currentColor;stroke-width:1.5;color:var(--blue)}
+.art .f{fill:currentColor}
+.art .o{fill:var(--tint)}
+.art .d{stroke-width:2.5;stroke-dasharray:5 5}
+.study{max-width:40em;margin-top:22px;padding-top:18px;border-top:1px solid var(--blue)}
+.ref{margin-top:12px}
+.ref a{color:var(--blue);font-weight:600}
+/* On phones the abstract link always takes the line below the journal. From 600px they share one. */
+.citation{margin-top:4px;color:var(--muted);font-size:1.0625rem}
+.citation a{display:flex;align-items:center;width:max-content;min-height:44px;color:var(--blue);font-weight:500}
+.study.related{margin-top:10px;padding-top:16px;border-top-color:#b3c5d9}
+.all{padding-top:12px}
+.all a{display:inline-flex;align-items:center;min-height:44px;color:var(--blue);font-weight:500}
+
+/* Home: contact */
+.contact{display:grid;gap:20px var(--col);padding-block:40px 48px}
+.contact h2+p{margin-top:8px}
+.facts{border-bottom:1px solid var(--line)}
+.facts>div{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;padding-block:14px;border-top:1px solid var(--line)}
+.facts dt{color:var(--muted)}
+.facts a{color:var(--blue)}
+.facts dd>p[lang=ko]{margin-top:8px;font-size:1rem;line-height:1.7;word-break:keep-all}
+.facts dd>a{display:inline-flex;align-items:center;min-height:44px;margin-block:-8px}
+.links{display:flex;flex-wrap:wrap;gap:0 20px;margin-block:-8px}
+.links a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+.links:not(:last-child){margin-bottom:0}
+.links+.links{margin-top:4px}
+
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* Research mirrors the English publications page at DITM Lab. */
+.research{padding-bottom:clamp(32px,4vw,56px)}
+.research .head{padding-block:clamp(24px,3vw,36px) 8px}
+.research .head h1,.moved h1{color:var(--blue);font-size:clamp(2rem,4vw,3rem);line-height:1.16;letter-spacing:-.018em}
+.head-links{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:4px;font-size:1rem}
+.head-links a{display:inline-flex;align-items:center;min-height:44px}
+.research a{text-decoration-line:underline;text-decoration-color:var(--under)}
+.research .head a{color:var(--blue)}
+@media (min-width:600px){
+.research .head{display:flex;align-items:baseline;justify-content:space-between;gap:24px;padding-bottom:20px}
+.head-links{margin-top:0;font-size:1.0625rem}
+}
+/* Each link is 8px wider than its label on both sides for touch. The negative margin
+   keeps the first label on the page edge, and the bar stays as wide as the label. */
+.research .filter{display:flex;flex-wrap:wrap;gap:0 clamp(16px,2vw,32px);border-bottom:1px solid var(--blue)}
+.research .filter a{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;gap:4px;position:relative;min-width:44px;min-height:48px;margin-inline:-8px;padding:0 8px;color:var(--muted);font-size:1rem;white-space:nowrap}
+.research .filter .count{margin-left:2px;font-size:.875rem;font-weight:500;font-variant-numeric:tabular-nums}
+.research .filter a[aria-current=page]{color:var(--blue);font-weight:650}
+.research .filter a[aria-current=page]::after{content:"";position:absolute;inset:auto 8px 0;border-bottom:3px solid var(--blue)}
+/* Counts, year links and the asterisk note. On wide screens the year links start at the paper column. */
+.list-meta{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 16px;min-height:44px;color:var(--muted);font-size:.875rem;line-height:1.4}
+.list-meta .corresp{grid-area:1/2}
+.list-meta .split{line-height:1.25}
+.list-meta .split a{display:inline-flex;align-items:center;min-height:44px;color:var(--blue)}
+@media(max-width:899px){
+  .list-meta .jumps{margin-top:-2px}
+}
+@media(max-width:379px){
+  .list-meta{column-gap:6px}
+  .list-meta .jumps{gap:0}
+  .list-meta .jumps a{min-width:min(44px,14.28%)}
+}
+.jumps{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:0 4px}
+.jumps a{display:inline-flex;align-items:center;min-width:44px;min-height:44px;color:var(--blue);font-size:1rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media (min-width:900px){
+.list-meta{grid-template-columns:minmax(max-content,15%) minmax(0,1fr) auto;gap:0 24px}
+.list-meta .corresp{grid-area:1/3}
+.jumps{grid-area:1/2;gap:0 8px}
+}
+.research .year{display:grid;grid-template-columns:minmax(104px,15%) minmax(0,1fr);gap:24px;padding-block:28px}
+.research .list-meta+.year{padding-top:20px}
+/* The papers stay in the last column when the heading is only for screen readers. */
+.research .year>div{grid-column:-2/-1}
+.research .year>h2:not(.sr-only){align-self:start;position:sticky;top:88px;color:var(--blue);font-size:1.4rem;line-height:1.1}
+.research .year+.year{border-top:1px solid var(--line)}
+.research .list-end{border-top:1px solid var(--line);padding-top:12px}
+.research .list-end a{display:inline-flex;align-items:center;min-height:46px;color:var(--blue);font-weight:550;font-size:1.0625rem}
+.research .list-end a::after{content:"";width:.43em;height:.43em;border:solid currentColor;border-width:1.5px 1.5px 0 0;transform:rotate(45deg);margin-left:9px}
+.research .list-end .to-top::after{transform:translateY(.14em) rotate(-45deg)}
+.research .papers-empty{padding-block:24px}
+.research .pub:target h3{color:var(--blue)}
+.research .pub+.pub{margin-top:20px;padding-top:20px;border-top:1px solid var(--line)}
+.research .pub h3{margin-bottom:4px;font-size:1.25rem;line-height:1.34;letter-spacing:-.005em;text-wrap:pretty}
+.research .pub h3 a{display:inline-block;max-width:100%}
+.research .authors,.research .journal{font-size:1.0625rem;line-height:1.45;word-break:normal}
+.research .authors strong{color:var(--blue)}
+.research .authors a{text-decoration-color:#aebfd1}
+.research .journal{color:var(--muted)}
+.research .recognition{margin-top:3px;font-size:1rem;line-height:1.45;color:var(--muted)}
+.research .recognition strong{color:var(--deep)}
+.paper-actions{display:flex;flex-wrap:wrap;align-items:start;gap:0 24px;margin-bottom:-8px;font-size:1rem;line-height:1.52}
+.paper-actions details[open]{flex-basis:100%;min-width:0}
+.paper-actions summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--blue);font-weight:500;cursor:pointer;list-style:none}
+.paper-actions summary::-webkit-details-marker{display:none}
+.paper-actions summary::after{content:"+";width:auto;height:auto;background:none;font-size:1.1875rem;line-height:1}
+.paper-actions [open]>summary::after{content:"−"}
+/* Keep disclosure controls together, above the expanded text. */
+@supports selector(details::details-content){
+  .paper-actions details{display:contents}
+  .paper-actions summary{order:-1}
+  .paper-actions details::details-content{flex:0 0 100%;min-width:0}
+  .paper-actions details:not([open])::details-content{display:none}
+}
+.paper-actions :is(p,dl){max-width:37em;padding-bottom:12px}
+.paper-actions .more strong{display:block;margin-bottom:3px;color:var(--deep)}
+.paper-actions .presentations dl{max-width:42em}
+.presentations dl>div{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:1.1em}
+.presentations dl>div+div{margin-top:13px}
+.presentations dt{white-space:nowrap;align-self:start;font-weight:600;color:var(--deep);font-variant-numeric:tabular-nums}
+.presentations li+li{margin-top:5px}
+@media (max-width:449px){
+  .paper-actions{column-gap:clamp(12px,4.5vw,20px)}
+  .paper-actions summary{gap:5px}
+  .paper-actions .coverage{display:none}
+  .presentations dl>div{gap:.8em}
+}
+@media (max-width:359px){
+  .paper-actions summary{font-size:.9375rem}
+}
+@media (max-width:899px){
+.research .year{grid-template-columns:minmax(0,1fr);gap:12px;padding-block:20px 24px}
+.research .list-meta+.year{padding-top:6px}
+.research .year>h2:not(.sr-only){position:static;font-size:1.21rem}
+}
+@media (max-width:740px){
+.research .filter{gap:0 clamp(16px,5vw,24px)}
+.research .filter a{font-size:.9375rem}
+.research .filter .count{margin-left:0;font-size:.8125rem}
+.list-meta{font-size:.8125rem}
+}
+@media (max-width:359px){
+.research .filter a{font-size:.875rem}
+.list-meta{column-gap:12px;font-size:.75rem}
+}
+@media (hover:hover) and (pointer:fine){
+.research .filter a:hover{color:var(--blue)}
+.research a:hover,.research .authors a:hover{text-decoration-color:currentColor}
+/* Underline the word only, not the plus sign beside it. */
+.paper-actions summary:hover .act{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}
+}
+
+/* Forwarding page for the publication list of the previous site */
+.moved{padding-block:clamp(24px,3vw,36px) 64px}
+.moved p{margin-top:12px}
+.moved a{color:var(--blue)}
+
+/* Footer */
+.foot{padding-block:32px max(32px,env(safe-area-inset-bottom));border-top:1px solid var(--line);font-size:1rem}
+.foot .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px}
+.foot a{display:inline-flex;align-items:center;min-height:44px}
+
+@media (max-width:359px){
+.top nav a{padding-inline:7px;font-size:.9375rem}
+.top nav a:last-child{margin-right:-7px}
+.citation{font-size:1rem}
+}
+
+@media (min-width:600px){
+.top nav{gap:4px}
+.top nav a{padding-inline:12px;font-size:1.0625rem}
+.top nav a:last-child{margin-right:0}
+.brand strong{font-size:1.375rem}
+.asks{padding-top:48px}
+.asks h2{margin-bottom:20px}
+.ask>summary{--plus:20px;padding-block:20px}
+.panel{padding-block:40px 48px}
+.panel>.wrap{grid-template-columns:var(--face) minmax(0,1fr)}
+.art{max-width:none}
+.citation{display:flex;flex-wrap:wrap;align-items:center;gap:0 20px}
+.facts>div{grid-template-columns:112px minmax(0,1fr)}
+}
+
+@media (min-width:1000px){
+.panel{padding-block:48px 56px}
+.contact{grid-template-columns:var(--face) minmax(0,1fr);padding-block:56px 64px}
+}
+
+@media (hover:hover) and (pointer:fine){
+.top nav a:hover{color:var(--blue)}
+.ask>summary:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}
+}
+
+@media (prefers-reduced-motion:reduce){
+summary::after{transition:none}
+}
+
+@media(max-width:599px){
+  .facts>div{grid-template-columns:1fr;gap:6px}
+  .facts dt{font-weight:600}
+  .panel .art{width:148px;justify-self:center}
+  .panel>.wrap{row-gap:14px}
+  .panel{padding-top:20px}
+}
+
+/* Keep the fourth question visible on shorter desktop screens. */
+@media(min-width:1000px) and (max-height:920px){.asks{padding-top:34px}.asks h2{margin-bottom:15px}.ask>summary{padding-block:15px}}
+
+@media(max-width:599px){.art{stroke-width:2}.panel h4,.ask h3{text-wrap:balance}.asks{padding-top:28px}.asks h2{margin-bottom:13px}.ask>summary{padding-block:14px}}
+@media(min-width:1000px) and (max-height:829px){:root{--face:clamp(238px,min(24.2vw,calc(75vh - 310px)),330px)}}
+
+/* Phones: the journal line follows the fourth question. Only one copy is displayed at any width. */
+.asks .journals{display:none}
+@media(max-width:599px){
+  .bio .journals{display:none}
+  .asks .journals{display:block;margin-top:20px}
+  .bio>.wrap{row-gap:16px;padding-block:22px 12px}
+  .bio-links{margin-top:8px}
+  .asks{padding-top:24px}
+}
+
+/* Retain a full final rule at compact phone sizes. */
+@media (min-width:360px) and (max-width:380px) and (max-height:825px){
+  .ask>summary{padding-block:12px}
+}

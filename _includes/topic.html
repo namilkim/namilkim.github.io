@@ -1,0 +1,29 @@
+{% assign copy = include.topic %}
+<details class="ask" id="{{ copy.id }}">
+  <summary class="wrap"><h3>{{ copy.question | escape }}</h3></summary>
+  <div class="panel">
+    <div class="wrap">
+      {% case copy.id %}
+      {% when 'ai' %}{% include diagram-ai.html %}
+      {% when 'platforms' %}{% include diagram-platforms.html %}
+      {% when 'entrepreneurship' %}{% include diagram-entrepreneurship.html %}
+      {% when 'innovation' %}{% include diagram-innovation.html %}
+      {% endcase %}
+      <div>
+        <h4>{{ copy.heading | escape }}</h4>
+        <p>{{ copy.agenda | escape }}</p>
+        {% for entry in copy.papers %}
+        {% assign paper = site.data.research.published | where: 'id', entry.id | first %}
+        <div class="study{% unless forloop.first %} related{% endunless %}">
+          <p>{{ entry.finding | escape }}</p>
+          <p class="ref"><a href="{{ paper.doi_url | default: paper.url | escape }}">{{ paper.title | escape }}</a></p>
+          <p class="citation">
+            <span><span class="keep"><em>{{ paper.journal | split: ' (' | first | escape }}</em>,</span> {{ paper.year }}</span>
+            <a href="{% include paper-url.html paper=paper %}" aria-label="Read abstract for {{ paper.title | escape }}">Read abstract</a>
+          </p>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</details>

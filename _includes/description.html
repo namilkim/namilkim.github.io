@@ -1,0 +1,7 @@
+{%- assign person = site.data.profile -%}
+{%- capture who -%}{{ person.name }}, {{ person.role }} at {{ person.university }}’s {{ person.department }}{%- endcapture -%}
+{%- case page.section -%}
+{%- when 'me' -%}{{ who | escape }}, studies {{ person.research_fields | escape }}.
+{%- when 'cv' -%}Curriculum vitae of {{ who | escape }}.
+{%- else -%}{{ page.summary | escape }} by {{ person.name | escape }}.
+{%- endcase -%}

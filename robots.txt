@@ -1,10 +1,8 @@
 ---
+layout: null
 permalink: /robots.txt
 ---
 User-agent: *
-Disallow: /assets/
-Disallow: /_site/
-Allow: /assets/pdf/
-Crawl-delay: 1
+Allow: /
 
-Sitemap: {{ site.baseurl | prepend: site.url }}/sitemap.xml
+Sitemap: {{ '/sitemap.xml' | absolute_url }}

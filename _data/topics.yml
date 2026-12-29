@@ -1,0 +1,43 @@
+# The four home page questions, in display order.
+# id        address of the question (/#ai) and name of its drawing (_includes/diagram-ai.html).
+# papers    one or two published papers, by id from research.yml, each with its plain-language finding.
+#           Titles, links, journals and years come from research.yml.
+- id: ai
+  heading: "AI, Decision-Making & Work"
+  question: "How does AI change the way people work and make decisions?"
+  art: "A Go board with a possible next move marked by a dotted circle."
+  agenda: "I study how people learn from AI and why some benefit more than others. An ongoing project examines how emergency physicians make decisions with AI-assisted chest X-rays."
+  papers:
+    - id: paper-10-1002-smj-3694
+      finding: "We compared 749,190 moves by professional Go players with an AI program’s recommendations. After the program’s release, move quality improved, especially early in the game, when uncertainty is highest."
+    - id: paper-the-dual-edges-of-ai-advancing-knowledge-while-reducing-diversity
+      finding: "A separate study of nearly 70,000 games showed that AI helped players create new knowledge, even as their standard move patterns became less diverse."
+
+- id: platforms
+  heading: "Digital Platforms & Markets"
+  question: "How do digital platforms shape markets?"
+  art: "Groups of sellers gaining access to buyers through a common marketplace at different times."
+  agenda: "I study how sellers reach customers, how sharing deals on social media affects sales, and how creators respond when platform rules change."
+  papers:
+    - id: paper-10-1002-sej-1538
+      finding: "We compared local markets where Craigslist, an online marketplace, launched at different times. More people started businesses after it arrived. The increase was especially large in low-income areas and among Black and immigrant communities."
+
+- id: entrepreneurship
+  heading: "Entrepreneurship"
+  question: "Who starts a business, and why?"
+  art: "An employee leaving an organization to start an independent business."
+  agenda: "I study how labor laws influence the move into self-employment and how public policy shapes efforts to turn scientific and technological knowledge into new ventures."
+  papers:
+    - id: paper-anti-labor-environments-and-employee-entrepreneurship-evidence-from-right-to-work-laws
+      finding: "We compared Michigan and Indiana with states that did not adopt right-to-work laws. After adoption, the estimated rise in self-employment was most pronounced among blue-collar and low-wage workers starting unincorporated businesses."
+
+- id: innovation
+  heading: "Innovation & Strategy"
+  question: "How do firms innovate and compete as industries evolve?"
+  art: "Some industry pairs converge over time while others remain separate."
+  agenda: "As industries converge, firms can face competitors from outside their sector. I study when firms form international alliances and how latecomers challenge market leaders. I also examine how digital services relate to profitability and how institutions shape innovation."
+  papers:
+    - id: paper-dynamic-patterns-of-industry-convergence-evidence-from-a-large-amount-of-unstructured-data
+      finding: "We measured industry convergence by tracking how often U.S. industries appeared together in two million newspaper articles from 1989 to 2012. Convergence increased overall, but some industry groups showed little change."
+    - id: paper-10-1016-j-respol-2024-105057
+      finding: "In a cross-country study, information processing explained more of the link between democracy and innovation than pro-market institutions did."

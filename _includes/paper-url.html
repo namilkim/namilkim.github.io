@@ -1,0 +1,6 @@
+{%- if include.paper.selected -%}
+  {{- '/research/' | relative_url -}}
+{%- else -%}
+  {{- '/research/all/' | relative_url -}}
+{%- endif -%}
+#{{ include.paper.id -}}

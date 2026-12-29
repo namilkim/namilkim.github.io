@@ -1,13 +1,15 @@
-_site
-.bundle
-.sass-cache
-.jekyll-cache
-.jekyll-metadata
-.DS_store
+_site/
+.jekyll-cache/
+.sass-cache/
+.bundle/
+vendor/
+.DS_Store
+# Made from assets/media/prof_pic.jpg by _tools/portrait.rb
+assets/media/generated/
+
+# Local development files and caches
 .ruby-version
-.tweet-cache
-Gemfile.lock
-assets/libs/
+.jekyll-metadata
+.tweet-cache/
 node_modules/
-vendor
-.idea
+.idea/

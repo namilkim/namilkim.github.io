@@ -1,0 +1,16 @@
+---
+layout: default
+title: Publications
+summary: Published papers and work in progress
+section: research
+lang: en
+permalink: /publications/
+moved_to: /research/all/
+sitemap: false
+---
+{% comment %} Address of the publication list on the previous site. site.js forwards its paper anchors. {% endcomment %}
+<section class="wrap moved" data-forward="all">
+  <h1>Publications</h1>
+  <p>This page has moved to <a href="{{ page.moved_to | relative_url }}">Research</a>.</p>
+</section>
+{% include paper-routes.html %}
